@@ -1,0 +1,351 @@
+﻿review_id,user_id,product_id,rating,comment,created_at
+1,12,57,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-07-18 00:47:22
+2,23,22,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-31 02:10:14
+3,80,72,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-05-14 15:24:01
+4,22,25,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-03-19 09:14:42
+5,14,73,4,"Paketleme çok özenliydi, teşekkürler.",2026-02-13 17:49:35
+6,129,3,2,Beklediğimden biraz küçük çıktı ama idare eder.,2026-09-15 23:44:57
+7,47,3,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-24 14:28:50
+8,63,57,2,Beklediğimden biraz küçük çıktı ama idare eder.,2026-08-20 05:06:54
+9,83,52,4,"Paketleme çok özenliydi, teşekkürler.",2026-05-12 16:31:42
+10,6,44,4,"Paketleme çok özenliydi, teşekkürler.",2026-10-30 01:32:32
+11,7,68,4,Fiyat performans açısından harika.,2026-05-08 06:35:49
+12,24,15,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-03-08 00:06:53
+13,44,37,3,Fiyat performans açısından harika.,2026-03-24 11:11:53
+14,23,20,4,"Paketleme çok özenliydi, teşekkürler.",2026-01-12 02:19:57
+15,44,8,5,Fiyat performans açısından harika.,2026-05-25 07:36:02
+16,47,4,5,Fiyat performans açısından harika.,2026-08-12 04:28:38
+17,100,13,4,"Paketleme çok özenliydi, teşekkürler.",2026-03-15 08:55:20
+18,83,34,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-06-30 23:11:57
+19,14,26,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-05 06:03:28
+20,61,64,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-19 00:12:12
+21,99,15,3,Fiyat performans açısından harika.,2026-11-30 17:26:03
+22,119,71,4,"Paketleme çok özenliydi, teşekkürler.",2026-08-07 11:38:01
+23,8,53,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-21 23:11:18
+24,69,71,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-07 19:53:24
+25,26,32,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-04 05:21:16
+26,33,39,4,"Paketleme çok özenliydi, teşekkürler.",2026-03-27 22:00:40
+27,22,65,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-04-01 21:25:31
+28,96,70,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-21 04:06:08
+29,109,72,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-09-26 20:37:30
+30,119,38,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-07-06 22:07:28
+31,1,8,5,"Paketleme çok özenliydi, teşekkürler.",2026-10-22 10:41:15
+32,70,33,5,"Paketleme çok özenliydi, teşekkürler.",2026-03-26 17:38:51
+33,90,28,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-21 16:35:16
+34,73,6,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-02-23 08:20:15
+35,18,39,2,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-08 19:04:25
+36,32,18,5,Fiyat performans açısından harika.,2026-01-07 22:10:30
+37,111,27,5,Fiyat performans açısından harika.,2026-02-21 04:12:10
+38,88,34,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-03 09:28:22
+39,116,35,3,Fiyat performans açısından harika.,2026-04-03 19:16:06
+40,88,27,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-24 04:38:25
+41,85,3,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-16 16:18:54
+42,1,61,1,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-06-07 04:08:57
+43,45,53,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-08-09 05:42:00
+44,126,51,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-06-06 04:08:28
+45,20,69,1,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-28 00:31:07
+46,114,16,4,"Paketleme çok özenliydi, teşekkürler.",2026-09-10 08:55:21
+47,92,50,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-08-11 04:31:50
+48,3,16,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-21 09:46:47
+49,114,2,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-02-23 06:22:09
+50,72,46,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-15 20:39:40
+51,78,29,3,"Paketleme çok özenliydi, teşekkürler.",2025-12-19 20:49:23
+52,93,5,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-09 10:10:45
+53,54,1,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-31 14:38:57
+54,102,15,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-07-08 02:20:01
+55,129,64,3,Kargo biraz geç geldi ama ürün kaliteli.,2025-12-20 22:19:11
+56,45,9,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-22 13:06:32
+57,17,17,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-21 01:18:10
+58,59,67,5,Fiyat performans açısından harika.,2026-03-31 21:32:35
+59,50,3,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-26 21:07:31
+60,65,72,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-29 21:29:41
+61,110,7,5,Fiyat performans açısından harika.,2026-09-16 02:09:15
+62,111,53,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-05-31 14:23:03
+63,120,64,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-09-20 17:10:26
+64,58,7,3,"Paketleme çok özenliydi, teşekkürler.",2025-12-15 12:30:45
+65,115,41,1,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-12 17:59:46
+66,86,11,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-16 08:44:30
+67,58,55,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-08 20:31:07
+68,51,22,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2025-12-18 01:17:25
+69,25,4,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-06-22 00:32:23
+70,86,33,3,"Paketleme çok özenliydi, teşekkürler.",2026-03-06 16:23:04
+71,62,44,5,Fiyat performans açısından harika.,2026-04-24 02:54:13
+72,61,10,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-24 12:59:38
+73,113,13,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-12 08:09:00
+74,32,11,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-13 11:32:09
+75,97,41,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-10-18 19:34:28
+76,16,57,2,Beklediğimden biraz küçük çıktı ama idare eder.,2026-06-23 21:25:49
+77,111,9,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-05-05 13:43:01
+78,14,38,5,"Paketleme çok özenliydi, teşekkürler.",2026-06-10 09:53:51
+79,25,53,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-09-08 23:56:54
+80,3,59,4,"Paketleme çok özenliydi, teşekkürler.",2026-10-15 16:39:29
+81,26,44,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-24 15:51:24
+82,7,59,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-19 14:11:08
+83,50,14,2,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-12 11:46:43
+84,18,25,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-11-04 22:27:59
+85,66,46,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-29 19:51:38
+86,114,24,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-02-07 01:40:57
+87,16,17,4,"Paketleme çok özenliydi, teşekkürler.",2026-01-03 02:21:37
+88,92,40,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-03-25 20:02:19
+89,38,19,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-09 13:39:15
+90,88,38,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-05-13 17:40:52
+91,38,8,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-09 01:23:55
+92,14,55,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-07-11 06:57:40
+93,52,9,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-06-12 22:07:51
+94,122,60,4,Fiyat performans açısından harika.,2026-02-20 20:42:53
+95,86,39,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-24 23:24:27
+96,27,59,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-11-25 04:33:54
+97,127,29,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-04 03:45:36
+98,58,30,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-19 10:57:18
+99,62,62,5,Fiyat performans açısından harika.,2026-10-25 17:22:27
+100,97,27,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-05-09 12:36:17
+101,93,2,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-29 23:54:51
+102,30,19,4,Kargo biraz geç geldi ama ürün kaliteli.,2025-12-17 05:37:49
+103,93,6,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-01-28 16:48:34
+104,51,37,3,Fiyat performans açısından harika.,2026-10-06 15:40:55
+105,45,44,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-15 21:22:10
+106,46,26,1,Fiyat performans açısından harika.,2026-03-19 00:32:34
+107,26,3,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-05-10 18:37:18
+108,98,15,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-10-07 20:23:11
+109,79,59,3,Fiyat performans açısından harika.,2026-06-02 08:44:26
+110,44,68,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-03-18 07:45:50
+111,112,9,2,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-24 19:09:10
+112,49,25,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-25 08:23:02
+113,96,41,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-27 16:32:11
+114,63,6,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-06-09 07:20:08
+115,49,69,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-23 21:45:02
+116,84,32,2,Fiyat performans açısından harika.,2026-10-07 18:14:55
+117,33,66,5,"Paketleme çok özenliydi, teşekkürler.",2026-01-17 19:49:08
+118,54,11,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-07-02 17:24:52
+119,17,22,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-08-27 23:41:21
+120,96,64,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-03 06:54:50
+121,83,48,4,"Paketleme çok özenliydi, teşekkürler.",2026-06-13 23:05:57
+122,127,61,3,"Paketleme çok özenliydi, teşekkürler.",2026-05-12 10:56:04
+123,10,27,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-02 23:32:54
+124,116,31,4,Fiyat performans açısından harika.,2026-04-12 13:06:57
+125,109,49,4,Fiyat performans açısından harika.,2026-12-10 22:12:15
+126,66,71,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-04-16 19:12:46
+127,76,57,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-11 22:24:41
+128,11,60,4,Fiyat performans açısından harika.,2026-08-13 16:16:54
+129,110,58,4,"Paketleme çok özenliydi, teşekkürler.",2026-09-21 03:42:26
+130,95,64,4,"Paketleme çok özenliydi, teşekkürler.",2025-12-28 17:14:49
+131,7,23,4,Fiyat performans açısından harika.,2026-09-27 13:22:55
+132,20,46,5,Fiyat performans açısından harika.,2026-12-11 09:26:31
+133,129,66,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-13 18:30:07
+134,71,30,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-02 15:25:49
+135,52,43,3,Fiyat performans açısından harika.,2026-01-28 18:29:14
+136,65,39,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-20 17:05:30
+137,71,25,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-17 05:25:50
+138,67,2,5,Fiyat performans açısından harika.,2026-08-17 07:29:01
+139,89,52,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-07 09:11:08
+140,4,61,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-27 12:17:03
+141,102,30,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-05-01 07:27:56
+142,54,61,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-11-22 00:19:40
+143,120,60,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-01 13:32:12
+144,81,25,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-12 17:55:08
+145,107,27,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-08-28 06:05:30
+146,8,48,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-06 21:58:46
+147,79,2,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-01-25 04:36:56
+148,91,44,3,"Paketleme çok özenliydi, teşekkürler.",2026-03-13 23:24:25
+149,104,69,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-08-15 03:11:06
+150,6,73,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-05-29 22:43:33
+151,40,43,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-17 08:43:51
+152,101,49,3,"Paketleme çok özenliydi, teşekkürler.",2025-12-18 04:29:14
+153,17,69,4,"Paketleme çok özenliydi, teşekkürler.",2026-02-15 07:57:27
+154,28,43,4,"Paketleme çok özenliydi, teşekkürler.",2026-10-16 20:18:04
+155,78,12,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-29 13:29:06
+156,46,5,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-07-27 09:48:57
+157,126,4,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-27 19:15:40
+158,99,37,3,Fiyat performans açısından harika.,2026-05-15 01:14:48
+159,18,59,2,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-14 19:23:57
+160,3,22,4,"Paketleme çok özenliydi, teşekkürler.",2026-03-16 17:48:10
+161,101,21,5,Kargo biraz geç geldi ama ürün kaliteli.,2025-12-15 19:16:42
+162,108,62,5,"Paketleme çok özenliydi, teşekkürler.",2025-12-28 15:27:09
+163,53,17,5,Fiyat performans açısından harika.,2026-07-26 00:04:35
+164,111,61,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-12 14:33:52
+165,80,26,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-06 14:18:57
+166,118,36,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-14 21:53:23
+167,115,9,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-09-05 16:27:37
+168,64,68,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-07-31 21:08:51
+169,126,59,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-02-10 12:40:33
+170,24,37,5,"Paketleme çok özenliydi, teşekkürler.",2026-05-05 13:43:58
+171,89,39,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-10-07 16:23:42
+172,107,32,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-16 02:03:34
+173,111,59,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-18 22:18:21
+174,47,73,2,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-11 13:54:09
+175,12,31,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-24 11:37:52
+176,71,69,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-16 19:58:14
+177,56,64,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-09-04 17:30:49
+178,32,48,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-08-09 14:14:03
+179,130,42,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-04-22 18:22:08
+180,65,27,4,"Paketleme çok özenliydi, teşekkürler.",2026-12-08 20:11:09
+181,7,10,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-10-03 07:39:36
+182,119,49,4,"Paketleme çok özenliydi, teşekkürler.",2026-08-12 02:42:07
+183,50,51,1,Fiyat performans açısından harika.,2026-01-04 15:46:29
+184,30,18,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-01-04 13:11:27
+185,119,63,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-04-29 09:42:40
+186,36,61,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-19 15:55:11
+187,44,3,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-10 02:40:12
+188,76,16,4,"Paketleme çok özenliydi, teşekkürler.",2026-09-10 16:53:54
+189,44,10,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-08 15:13:18
+190,70,20,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-10-15 17:02:47
+191,56,5,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-23 01:00:34
+192,56,57,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-01-30 04:50:36
+193,27,50,5,"Paketleme çok özenliydi, teşekkürler.",2026-06-19 19:04:18
+194,14,1,1,"Paketleme çok özenliydi, teşekkürler.",2026-03-12 16:43:53
+195,52,32,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-04-14 08:16:23
+196,52,12,1,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-17 04:14:59
+197,4,44,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-10-14 13:58:32
+198,17,29,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-08-19 16:34:57
+199,43,22,1,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-02 04:58:43
+200,28,42,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-04-26 05:16:57
+201,49,27,5,"Paketleme çok özenliydi, teşekkürler.",2026-10-21 04:05:14
+202,110,16,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-11-23 16:11:14
+203,92,42,3,"Paketleme çok özenliydi, teşekkürler.",2026-05-31 17:12:11
+204,81,2,4,"Paketleme çok özenliydi, teşekkürler.",2026-09-23 01:51:42
+205,57,9,5,Fiyat performans açısından harika.,2026-02-25 06:36:49
+206,95,6,2,Kargo biraz geç geldi ama ürün kaliteli.,2025-12-20 15:04:10
+207,106,39,5,"Paketleme çok özenliydi, teşekkürler.",2026-09-06 00:19:19
+208,27,69,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-08 01:06:30
+209,44,33,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-30 10:24:34
+210,84,50,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-19 15:56:10
+211,35,43,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-02 15:50:29
+212,82,62,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-03-19 16:42:17
+213,115,49,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-26 08:11:36
+214,60,65,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2025-12-27 16:06:23
+215,60,3,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-06-18 19:23:26
+216,80,31,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-12 18:16:42
+217,21,8,3,"Paketleme çok özenliydi, teşekkürler.",2026-05-31 05:50:33
+218,76,26,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-07-17 10:32:08
+219,10,31,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-05 18:59:09
+220,114,43,3,Fiyat performans açısından harika.,2026-07-11 02:41:42
+221,11,67,5,"Paketleme çok özenliydi, teşekkürler.",2026-09-09 00:54:35
+222,74,4,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-06-20 16:02:07
+223,85,44,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-02-24 00:53:09
+224,14,32,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-07-20 10:05:23
+225,57,49,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-02-22 19:32:02
+226,114,1,2,"Paketleme çok özenliydi, teşekkürler.",2026-07-11 10:57:27
+227,14,19,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-04-26 08:30:59
+228,24,23,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-04-17 00:58:16
+229,61,65,2,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-22 18:31:55
+230,120,40,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-12 05:48:07
+231,63,55,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-29 06:15:24
+232,78,37,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-14 07:14:29
+233,52,35,5,"Paketleme çok özenliydi, teşekkürler.",2026-10-31 04:47:12
+234,21,47,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-01 20:08:54
+235,121,57,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-12-02 11:33:44
+236,111,20,5,"Paketleme çok özenliydi, teşekkürler.",2026-11-11 13:03:19
+237,6,49,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-15 16:33:03
+238,77,69,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-12 14:33:21
+239,45,33,4,Fiyat performans açısından harika.,2026-01-08 02:01:23
+240,117,37,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-07-06 14:36:24
+241,124,10,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-10 12:59:21
+242,121,26,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-06-04 20:36:41
+243,2,2,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-04-06 03:54:58
+244,96,63,4,"Paketleme çok özenliydi, teşekkürler.",2026-10-26 13:34:54
+245,102,48,4,Fiyat performans açısından harika.,2026-03-24 14:38:25
+246,19,53,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-10 16:10:50
+247,99,73,3,"Paketleme çok özenliydi, teşekkürler.",2026-05-03 21:47:08
+248,66,45,4,"Paketleme çok özenliydi, teşekkürler.",2026-06-06 16:22:12
+249,95,8,5,"Paketleme çok özenliydi, teşekkürler.",2025-12-12 14:45:23
+250,64,32,4,Fiyat performans açısından harika.,2026-10-09 16:07:34
+251,8,19,3,"Paketleme çok özenliydi, teşekkürler.",2026-08-17 02:52:52
+252,38,33,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-06-26 19:54:54
+253,42,2,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-05-08 12:59:21
+254,99,51,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-09-23 06:13:58
+255,49,55,3,"Paketleme çok özenliydi, teşekkürler.",2026-02-22 09:21:07
+256,129,69,5,"Paketleme çok özenliydi, teşekkürler.",2026-11-20 05:34:24
+257,79,53,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-19 14:31:44
+258,23,14,5,Fiyat performans açısından harika.,2026-08-10 00:23:32
+259,37,35,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-11-10 02:16:30
+260,102,40,1,Kargo biraz geç geldi ama ürün kaliteli.,2026-05-02 17:28:26
+261,126,1,2,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-10-09 17:02:45
+262,107,68,4,Fiyat performans açısından harika.,2026-08-10 04:42:18
+263,111,22,3,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-15 01:41:58
+264,35,26,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-04-15 21:07:59
+265,29,58,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-09-18 08:17:16
+266,48,26,2,Kargo biraz geç geldi ama ürün kaliteli.,2026-01-05 22:26:07
+267,50,34,5,"Paketleme çok özenliydi, teşekkürler.",2026-08-24 23:44:58
+268,113,14,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-07-09 15:29:10
+269,21,38,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-26 10:08:39
+270,71,9,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-11 19:43:26
+271,61,62,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-02-24 01:45:32
+272,3,8,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-07-03 20:43:54
+273,11,13,3,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-09-03 16:09:30
+274,97,67,5,Fiyat performans açısından harika.,2026-06-23 13:32:30
+275,125,61,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-05 17:12:23
+276,110,44,4,Fiyat performans açısından harika.,2026-07-14 12:06:00
+277,81,31,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-02-10 04:39:26
+278,103,49,5,Fiyat performans açısından harika.,2026-08-07 09:59:14
+279,85,13,1,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-04-01 07:00:06
+280,103,18,1,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-04-16 14:53:52
+281,72,32,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-20 11:42:09
+282,122,66,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-18 05:42:18
+283,1,42,1,Fiyat performans açısından harika.,2026-04-16 09:31:45
+284,12,42,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-01-24 05:38:52
+285,125,52,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-18 17:13:16
+286,90,55,5,"Paketleme çok özenliydi, teşekkürler.",2026-07-03 12:37:47
+287,26,50,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-25 05:21:26
+288,37,67,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-01-07 05:32:56
+289,130,5,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2025-12-29 08:04:53
+290,78,71,5,"Paketleme çok özenliydi, teşekkürler.",2026-11-01 16:36:50
+291,44,58,5,"Paketleme çok özenliydi, teşekkürler.",2026-12-11 12:58:22
+292,62,32,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-01-31 17:37:53
+293,112,4,3,Fiyat performans açısından harika.,2026-02-19 17:04:55
+294,99,36,3,Fiyat performans açısından harika.,2026-11-16 13:35:26
+295,122,16,5,Beklediğimden biraz küçük çıktı ama idare eder.,2025-12-24 11:32:25
+296,126,12,5,Fiyat performans açısından harika.,2026-02-28 19:33:39
+297,58,74,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-22 21:52:27
+298,17,44,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-06-18 20:01:36
+299,98,72,5,"Paketleme çok özenliydi, teşekkürler.",2026-02-24 18:02:39
+300,60,29,3,Fiyat performans açısından harika.,2026-01-19 16:29:52
+301,23,15,2,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-24 16:36:18
+302,49,15,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-07-22 02:16:01
+303,81,49,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-08-18 13:36:24
+304,80,8,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-11-02 02:55:27
+305,100,55,4,Fiyat performans açısından harika.,2026-05-12 06:03:04
+306,33,67,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-08-24 20:19:06
+307,57,14,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-06-20 14:20:11
+308,118,41,3,Fiyat performans açısından harika.,2026-07-04 13:03:29
+309,57,64,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-11 15:52:27
+310,73,19,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-10 16:46:06
+311,9,41,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-07-29 14:03:04
+312,32,36,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-03-21 17:34:05
+313,123,28,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2025-12-31 09:33:33
+314,97,8,5,Fiyat performans açısından harika.,2026-05-03 14:42:54
+315,40,27,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-03-08 01:20:00
+316,14,23,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-08-04 15:56:42
+317,101,39,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-09-17 02:51:00
+318,41,3,4,Fiyat performans açısından harika.,2026-01-08 20:38:28
+319,109,61,5,"Paketleme çok özenliydi, teşekkürler.",2025-12-17 10:01:09
+320,101,10,4,Fiyat performans açısından harika.,2026-12-08 14:14:35
+321,73,25,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-12-05 00:43:06
+322,101,13,3,Beklediğimden biraz küçük çıktı ama idare eder.,2026-03-03 09:37:41
+323,14,39,4,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-24 00:04:30
+324,36,57,5,Fiyat performans açısından harika.,2026-06-21 04:16:45
+325,38,27,3,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-12-07 21:23:52
+326,51,2,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-11-22 21:16:50
+327,27,19,4,"Paketleme çok özenliydi, teşekkürler.",2026-10-31 11:34:27
+328,25,46,5,Kargo biraz geç geldi ama ürün kaliteli.,2026-01-12 09:17:58
+329,14,16,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-06-12 02:40:31
+330,87,56,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-10-19 10:05:42
+331,104,32,1,Kargo biraz geç geldi ama ürün kaliteli.,2026-08-17 11:11:00
+332,102,63,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-04 21:48:53
+333,45,49,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-05-01 12:07:21
+334,23,60,5,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-07-17 01:10:14
+335,98,36,5,"Paketleme çok özenliydi, teşekkürler.",2026-09-27 01:45:37
+336,95,2,2,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-12-11 17:06:53
+337,32,63,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-11-23 03:27:47
+338,58,3,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-05-22 21:00:47
+339,123,36,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-27 13:53:26
+340,47,50,4,"Kesinlikle tavsiye ederim, tekrar alacağım.",2026-05-04 16:01:02
+341,112,39,4,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-10-16 18:59:27
+342,84,9,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-09-13 11:07:47
+343,48,52,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-01-03 23:26:38
+344,101,72,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-10-28 04:57:25
+345,126,9,4,Beklediğimden biraz küçük çıktı ama idare eder.,2026-08-08 22:17:01
+346,32,27,5,"Ürün tam beklediğim gibi geldi, çok memnunum.",2026-03-25 13:37:46
+347,47,24,1,"Paketleme çok özenliydi, teşekkürler.",2026-07-05 18:52:47
+348,81,16,1,Beklediğimden biraz küçük çıktı ama idare eder.,2025-12-28 02:57:47
+349,53,21,2,Fiyat performans açısından harika.,2026-09-23 12:13:24
+350,9,11,5,Beklediğimden biraz küçük çıktı ama idare eder.,2026-01-08 16:06:47

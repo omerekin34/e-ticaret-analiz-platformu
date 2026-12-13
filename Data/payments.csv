@@ -1,0 +1,551 @@
+﻿payment_id,order_id,payment_method,amount,payment_status,paid_at
+1,1,Kapıda Ödeme,15737.82,Tamamlandı,2026-05-30 10:01:29
+2,2,Kapıda Ödeme,54280.06,Tamamlandı,2026-01-15 13:32:38
+3,3,Banka Kartı,22596.08,Tamamlandı,2026-01-06 05:17:11
+4,4,Kapıda Ödeme,21110.71,Tamamlandı,2026-03-24 12:12:30
+5,5,Havale/EFT,67454.98,Tamamlandı,2026-03-08 11:03:42
+6,6,Banka Kartı,54707.49,Tamamlandı,2026-05-05 08:26:50
+7,7,Kredi Kartı,31517.76,Tamamlandı,2026-01-12 10:02:16
+8,8,Kredi Kartı,8265.02,Tamamlandı,2026-08-05 20:34:26
+9,9,Kredi Kartı,77427.09,Tamamlandı,2025-12-26 23:55:07
+10,10,Kapıda Ödeme,63494.46,Tamamlandı,2026-09-19 16:47:37
+11,11,Kredi Kartı,51326.04,Tamamlandı,2026-05-10 14:11:29
+12,12,Banka Kartı,37244.10,Tamamlandı,2026-12-08 18:37:35
+13,13,Banka Kartı,33541.86,Tamamlandı,2026-05-16 22:17:39
+14,14,Kredi Kartı,69097.10,İade Edildi,2026-08-07 18:35:16
+15,15,Banka Kartı,86059.63,Tamamlandı,2026-08-24 04:00:37
+16,16,Kredi Kartı,170624.10,Tamamlandı,2026-07-02 16:08:15
+17,17,Havale/EFT,105608.61,Tamamlandı,2026-04-02 14:06:02
+18,18,Kapıda Ödeme,36607.23,Tamamlandı,2026-09-14 16:39:40
+19,19,Kapıda Ödeme,79527.73,İade Edildi,2026-08-01 08:51:43
+20,20,Kredi Kartı,122450.80,Tamamlandı,2026-01-03 15:36:30
+21,21,Kredi Kartı,137812.59,Tamamlandı,2026-10-08 18:34:03
+22,22,Banka Kartı,116640.53,İade Edildi,2026-10-26 21:06:01
+23,23,Havale/EFT,40848.99,Tamamlandı,2026-02-18 09:39:35
+24,24,Havale/EFT,84673.93,İade Edildi,2026-08-17 23:57:43
+25,25,Kapıda Ödeme,6602.69,Tamamlandı,2026-06-22 07:51:42
+26,26,Banka Kartı,20453.92,İade Edildi,2026-05-31 19:31:49
+27,27,Kapıda Ödeme,18963.12,Tamamlandı,2025-12-16 11:50:34
+28,28,Kredi Kartı,40428.11,İade Edildi,2026-02-28 16:03:44
+29,29,Kredi Kartı,59154.40,İade Edildi,2026-11-07 15:52:46
+30,30,Banka Kartı,105091.01,Tamamlandı,2026-08-24 10:37:09
+31,31,Kredi Kartı,111600.40,Tamamlandı,2026-12-08 19:18:44
+32,32,Kapıda Ödeme,55404.30,Tamamlandı,2026-10-20 12:59:54
+33,33,Havale/EFT,89498.77,Tamamlandı,2026-07-01 13:33:13
+34,34,Havale/EFT,25225.70,Tamamlandı,2026-04-02 09:47:20
+35,35,Havale/EFT,4619.11,Tamamlandı,2026-02-25 23:11:02
+36,36,Kredi Kartı,26090.28,Tamamlandı,2025-12-25 09:16:36
+37,37,Kapıda Ödeme,118032.19,Tamamlandı,2026-10-12 19:02:48
+38,38,Banka Kartı,46612.25,Tamamlandı,2026-08-02 03:53:57
+39,39,Banka Kartı,38529.89,Tamamlandı,2026-06-28 14:39:58
+40,40,Banka Kartı,114829.50,Tamamlandı,2026-06-30 15:44:48
+41,41,Kredi Kartı,68129.96,Tamamlandı,2026-09-09 14:02:20
+42,42,Havale/EFT,65610.85,İade Edildi,2026-03-12 07:20:43
+43,43,Banka Kartı,16344.56,Tamamlandı,2026-08-08 06:00:06
+44,44,Kredi Kartı,33377.08,Tamamlandı,2026-02-16 03:42:38
+45,45,Kredi Kartı,130575.12,İade Edildi,2026-08-31 02:22:41
+46,46,Kapıda Ödeme,6730.22,Tamamlandı,2025-12-26 08:07:47
+47,47,Kredi Kartı,49803.56,Tamamlandı,2026-05-01 01:02:08
+48,48,Havale/EFT,8392.79,Tamamlandı,2026-03-15 06:02:57
+49,49,Kredi Kartı,48870.04,Tamamlandı,2026-08-23 17:14:11
+50,50,Kredi Kartı,47487.69,Tamamlandı,2025-12-12 10:41:36
+51,51,Banka Kartı,63302.79,Tamamlandı,2026-02-11 11:30:26
+52,52,Kredi Kartı,47741.34,Tamamlandı,2026-01-15 01:26:59
+53,53,Havale/EFT,95018.78,Tamamlandı,2026-03-29 11:56:02
+54,54,Kapıda Ödeme,61353.34,Tamamlandı,2026-10-11 03:05:38
+55,55,Kapıda Ödeme,26512.63,Tamamlandı,2026-05-16 11:00:28
+56,56,Kapıda Ödeme,70812.82,Tamamlandı,2026-04-28 11:24:16
+57,57,Havale/EFT,31662.40,Tamamlandı,2026-08-29 09:43:08
+58,58,Banka Kartı,18127.78,Tamamlandı,2026-05-14 19:01:01
+59,59,Kapıda Ödeme,40562.97,İade Edildi,2026-05-18 19:05:35
+60,60,Havale/EFT,15601.98,Tamamlandı,2026-07-27 22:40:46
+61,61,Kredi Kartı,58846.97,Tamamlandı,2026-02-28 03:02:40
+62,62,Havale/EFT,3249.86,Tamamlandı,2026-07-01 09:43:42
+63,63,Kapıda Ödeme,47764.06,Tamamlandı,2025-12-18 07:14:34
+64,64,Kapıda Ödeme,24840.03,Tamamlandı,2026-09-24 12:39:37
+65,65,Banka Kartı,98958.42,Tamamlandı,2026-09-11 14:14:54
+66,66,Kredi Kartı,42524.76,Tamamlandı,2026-01-07 23:34:30
+67,67,Kapıda Ödeme,25582.72,Tamamlandı,2026-12-04 07:22:16
+68,68,Kapıda Ödeme,23574.98,İade Edildi,2026-01-16 08:25:25
+69,69,Kredi Kartı,1713.40,Tamamlandı,2026-07-13 18:35:30
+70,70,Havale/EFT,54807.78,İade Edildi,2026-04-01 19:41:28
+71,71,Kredi Kartı,151355.22,Tamamlandı,2026-09-20 08:07:12
+72,72,Kapıda Ödeme,67179.94,Tamamlandı,2026-10-30 13:59:07
+73,73,Kredi Kartı,102164.70,Tamamlandı,2026-07-17 11:20:10
+74,74,Kapıda Ödeme,41059.97,İade Edildi,2026-12-02 16:31:08
+75,75,Kapıda Ödeme,64891.78,Tamamlandı,2026-07-26 17:20:28
+76,76,Banka Kartı,118233.70,İade Edildi,2026-04-26 12:30:00
+77,77,Kredi Kartı,9610.36,Tamamlandı,2026-04-26 06:43:12
+78,78,Kredi Kartı,24098.24,Tamamlandı,2026-10-25 01:10:01
+79,79,Kredi Kartı,17108.68,Tamamlandı,2026-03-29 17:15:26
+80,80,Kredi Kartı,54961.66,Tamamlandı,2026-03-10 05:14:40
+81,81,Havale/EFT,65032.31,Tamamlandı,2026-08-04 19:44:02
+82,82,Kredi Kartı,51017.52,Tamamlandı,2026-02-25 21:07:25
+83,83,Havale/EFT,101577.51,Tamamlandı,2026-06-06 22:40:43
+84,84,Havale/EFT,54187.59,Tamamlandı,2026-12-08 09:34:43
+85,85,Havale/EFT,12310.20,Tamamlandı,2026-05-18 05:09:53
+86,86,Kapıda Ödeme,37155.49,Tamamlandı,2026-07-23 14:32:12
+87,87,Kredi Kartı,84443.96,Tamamlandı,2025-12-14 03:22:20
+88,88,Havale/EFT,103399.82,Tamamlandı,2026-03-23 17:42:58
+89,89,Banka Kartı,30428.38,Tamamlandı,2026-02-18 07:27:37
+90,90,Banka Kartı,84290.37,Tamamlandı,2026-05-19 10:47:16
+91,91,Kapıda Ödeme,52941.05,Tamamlandı,2026-06-26 22:29:56
+92,92,Havale/EFT,10345.66,Tamamlandı,2026-01-22 16:20:36
+93,93,Havale/EFT,82098.17,Tamamlandı,2026-07-17 06:50:01
+94,94,Kredi Kartı,26553.60,İade Edildi,2026-01-09 10:42:16
+95,95,Havale/EFT,153290.52,Tamamlandı,2026-06-25 17:53:41
+96,96,Banka Kartı,88122.87,Tamamlandı,2026-04-05 14:38:38
+97,97,Kredi Kartı,72499.81,Tamamlandı,2026-04-23 08:43:48
+98,98,Kapıda Ödeme,46475.16,Tamamlandı,2026-01-26 18:37:17
+99,99,Kapıda Ödeme,49674.15,İade Edildi,2026-10-20 03:58:57
+100,100,Banka Kartı,2284.54,Tamamlandı,2026-06-29 16:11:50
+101,101,Kredi Kartı,37250.36,Tamamlandı,2026-03-22 09:53:42
+102,102,Kapıda Ödeme,90446.21,İade Edildi,2026-11-17 13:59:02
+103,103,Kredi Kartı,22301.85,Tamamlandı,2026-07-09 05:38:29
+104,104,Kapıda Ödeme,60274.41,İade Edildi,2026-10-24 03:06:05
+105,105,Kredi Kartı,51644.66,İade Edildi,2026-10-16 10:56:33
+106,106,Havale/EFT,998.87,Tamamlandı,2026-07-23 14:25:05
+107,107,Kredi Kartı,54238.45,Tamamlandı,2026-03-19 11:30:23
+108,108,Banka Kartı,82067.32,Tamamlandı,2026-09-07 22:21:21
+109,109,Kredi Kartı,82055.13,Tamamlandı,2026-06-02 06:55:18
+110,110,Kredi Kartı,86177.90,Tamamlandı,2026-05-07 18:39:43
+111,111,Kapıda Ödeme,45169.44,Tamamlandı,2026-07-19 01:07:51
+112,112,Kredi Kartı,15150.16,Tamamlandı,2026-06-18 03:46:35
+113,113,Kredi Kartı,106983.19,Tamamlandı,2026-10-07 08:38:01
+114,114,Kredi Kartı,108340.78,Tamamlandı,2026-03-16 19:29:26
+115,115,Kredi Kartı,84750.11,Tamamlandı,2026-10-02 12:10:56
+116,116,Havale/EFT,32750.58,Tamamlandı,2026-04-23 05:53:15
+117,117,Kredi Kartı,39106.43,Tamamlandı,2026-10-09 13:07:29
+118,118,Kredi Kartı,68765.75,Tamamlandı,2026-06-08 12:47:50
+119,119,Kredi Kartı,36147.36,Tamamlandı,2026-09-03 00:56:34
+120,120,Kredi Kartı,123891.80,Tamamlandı,2026-06-09 06:14:44
+121,121,Kredi Kartı,36203.29,Tamamlandı,2026-11-25 12:13:40
+122,122,Kredi Kartı,39444.51,Tamamlandı,2026-07-28 05:38:23
+123,123,Havale/EFT,27437.49,Tamamlandı,2026-11-12 02:39:34
+124,124,Kredi Kartı,9446.81,Tamamlandı,2025-12-22 22:56:50
+125,125,Kredi Kartı,29915.27,İade Edildi,2026-06-17 12:18:28
+126,126,Banka Kartı,65699.80,Tamamlandı,2026-01-26 11:43:09
+127,127,Kredi Kartı,60304.79,Tamamlandı,2026-03-22 11:04:29
+128,128,Kredi Kartı,8419.82,Tamamlandı,2026-01-07 13:40:18
+129,129,Kredi Kartı,103381.00,Tamamlandı,2026-05-09 22:47:37
+130,130,Havale/EFT,54577.57,Tamamlandı,2026-08-15 10:10:35
+131,131,Kredi Kartı,2805.71,Tamamlandı,2026-10-14 14:49:38
+132,132,Banka Kartı,19123.98,Tamamlandı,2026-03-07 22:07:58
+133,133,Kredi Kartı,19720.42,Tamamlandı,2026-09-01 05:18:25
+134,134,Kredi Kartı,65962.20,Tamamlandı,2026-09-10 15:27:20
+135,135,Kredi Kartı,54118.52,Tamamlandı,2026-03-11 15:07:30
+136,136,Havale/EFT,3108.44,İade Edildi,2026-10-19 02:03:57
+137,137,Havale/EFT,70129.45,Tamamlandı,2026-04-13 22:50:40
+138,138,Banka Kartı,57383.97,İade Edildi,2026-05-21 12:06:35
+139,139,Kredi Kartı,26626.52,Tamamlandı,2026-04-28 11:07:00
+140,140,Kredi Kartı,79822.88,Tamamlandı,2026-06-30 22:11:21
+141,141,Kredi Kartı,3426.81,Tamamlandı,2026-07-08 08:39:32
+142,142,Kredi Kartı,29868.21,Tamamlandı,2025-12-16 02:38:53
+143,143,Kredi Kartı,23100.04,Tamamlandı,2026-09-10 12:07:25
+144,144,Kapıda Ödeme,17673.53,Tamamlandı,2026-10-31 12:28:25
+145,145,Kapıda Ödeme,85063.29,Tamamlandı,2026-03-24 14:37:06
+146,146,Kredi Kartı,52242.21,Tamamlandı,2026-03-18 17:57:01
+147,147,Kapıda Ödeme,96729.30,Tamamlandı,2026-04-02 21:45:16
+148,148,Kredi Kartı,89800.60,Tamamlandı,2026-01-17 10:55:56
+149,149,Kapıda Ödeme,60470.22,Tamamlandı,2026-05-16 06:19:28
+150,150,Kapıda Ödeme,58538.90,Tamamlandı,2026-08-30 23:20:29
+151,151,Kapıda Ödeme,15928.22,Tamamlandı,2026-09-29 03:13:59
+152,152,Kredi Kartı,27829.32,Tamamlandı,2026-10-27 04:59:33
+153,153,Banka Kartı,55991.89,Tamamlandı,2026-04-24 03:37:35
+154,154,Banka Kartı,62636.55,Tamamlandı,2026-01-10 20:39:42
+155,155,Banka Kartı,106210.58,İade Edildi,2026-07-15 16:49:00
+156,156,Banka Kartı,57145.08,Tamamlandı,2026-12-09 01:15:51
+157,157,Kredi Kartı,83388.00,Tamamlandı,2026-02-19 15:37:47
+158,158,Banka Kartı,31236.75,Tamamlandı,2026-06-15 09:50:27
+159,159,Havale/EFT,15737.82,Tamamlandı,2026-04-13 05:31:43
+160,160,Kredi Kartı,35920.16,Tamamlandı,2026-04-28 15:14:05
+161,161,Kapıda Ödeme,28776.29,Tamamlandı,2026-03-07 05:12:23
+162,162,Kredi Kartı,20981.24,Tamamlandı,2026-11-24 15:39:15
+163,163,Kredi Kartı,86133.37,Tamamlandı,2026-07-23 03:24:44
+164,164,Havale/EFT,63655.12,Tamamlandı,2026-03-26 19:59:28
+165,165,Kredi Kartı,12612.87,Tamamlandı,2026-02-21 07:41:51
+166,166,Kapıda Ödeme,64343.16,Tamamlandı,2026-09-28 02:42:12
+167,167,Kredi Kartı,59697.14,Tamamlandı,2026-09-03 15:02:41
+168,168,Kapıda Ödeme,109709.53,Tamamlandı,2026-12-08 14:37:51
+169,169,Kapıda Ödeme,65459.64,Tamamlandı,2026-11-30 17:09:44
+170,170,Kredi Kartı,108105.09,İade Edildi,2026-02-24 04:30:48
+171,171,Kredi Kartı,83960.52,Tamamlandı,2026-06-24 03:02:05
+172,172,Havale/EFT,122971.64,İade Edildi,2026-09-24 14:24:28
+173,173,Kredi Kartı,18710.72,Tamamlandı,2026-02-27 21:03:03
+174,174,Kredi Kartı,36435.91,Tamamlandı,2026-03-13 13:05:25
+175,175,Kapıda Ödeme,117720.22,Tamamlandı,2026-09-23 22:43:11
+176,176,Havale/EFT,5909.58,İade Edildi,2026-03-16 08:09:15
+177,177,Kapıda Ödeme,5786.16,Tamamlandı,2026-11-16 06:34:25
+178,178,Banka Kartı,40198.08,Tamamlandı,2026-03-25 09:46:53
+179,179,Kapıda Ödeme,19697.98,Tamamlandı,2026-03-02 15:20:26
+180,180,Kredi Kartı,108961.02,Tamamlandı,2026-03-11 08:23:35
+181,181,Havale/EFT,113039.48,Tamamlandı,2026-03-01 01:56:44
+182,182,Kredi Kartı,63408.00,İade Edildi,2026-11-01 14:14:01
+183,183,Kredi Kartı,30573.79,İade Edildi,2026-03-19 07:21:16
+184,184,Kapıda Ödeme,51059.81,Tamamlandı,2026-11-02 03:13:44
+185,185,Havale/EFT,4756.62,Tamamlandı,2026-08-09 13:45:56
+186,186,Kredi Kartı,92972.52,Tamamlandı,2026-04-29 14:26:25
+187,187,Kredi Kartı,23916.74,Tamamlandı,2026-02-10 22:00:31
+188,188,Kredi Kartı,29221.78,Tamamlandı,2026-10-10 20:15:27
+189,189,Kredi Kartı,52859.65,Tamamlandı,2026-01-22 18:26:27
+190,190,Kredi Kartı,45973.99,Tamamlandı,2026-01-27 21:22:24
+191,191,Kredi Kartı,17698.91,Tamamlandı,2026-12-04 16:48:00
+192,192,Havale/EFT,19751.82,İade Edildi,2026-01-11 19:34:55
+193,193,Kredi Kartı,37123.55,Tamamlandı,2026-08-31 19:03:01
+194,194,Kredi Kartı,7879.44,Tamamlandı,2026-08-26 23:35:08
+195,195,Kredi Kartı,12919.25,Tamamlandı,2026-06-21 15:59:39
+196,196,Kredi Kartı,58118.25,Tamamlandı,2026-08-07 17:18:26
+197,197,Kredi Kartı,83868.96,Tamamlandı,2025-12-14 21:45:44
+198,198,Kredi Kartı,47673.62,Tamamlandı,2026-10-05 03:17:51
+199,199,Havale/EFT,60777.87,Tamamlandı,2026-11-10 04:40:36
+200,200,Kapıda Ödeme,56030.94,İade Edildi,2026-07-10 14:55:41
+201,201,Havale/EFT,15704.97,Tamamlandı,2025-12-28 17:56:47
+202,202,Havale/EFT,77437.58,Tamamlandı,2026-11-06 16:03:25
+203,203,Kredi Kartı,79924.46,İade Edildi,2026-06-17 15:18:48
+204,204,Kredi Kartı,46566.03,Tamamlandı,2026-05-05 11:49:40
+205,205,Banka Kartı,23018.64,Tamamlandı,2026-08-10 09:03:56
+206,206,Kredi Kartı,34075.64,Tamamlandı,2026-04-13 19:55:28
+207,207,Kredi Kartı,75207.75,Tamamlandı,2026-06-21 12:58:14
+208,208,Banka Kartı,63540.43,Tamamlandı,2026-11-26 03:07:19
+209,209,Kredi Kartı,31722.17,Tamamlandı,2026-11-19 11:25:19
+210,210,Kapıda Ödeme,43782.25,İade Edildi,2026-11-25 16:40:10
+211,211,Kapıda Ödeme,58916.96,Tamamlandı,2026-07-23 10:56:05
+212,212,Havale/EFT,95308.93,Tamamlandı,2026-11-14 17:32:18
+213,213,Kredi Kartı,51402.20,Tamamlandı,2026-03-29 00:43:24
+214,214,Banka Kartı,29090.30,İade Edildi,2026-06-20 22:39:48
+215,215,Kredi Kartı,90305.50,Tamamlandı,2026-02-21 08:30:55
+216,216,Havale/EFT,36285.92,Tamamlandı,2026-10-05 03:28:02
+217,217,Kapıda Ödeme,114908.39,Tamamlandı,2026-12-03 01:49:43
+218,218,Kredi Kartı,50645.13,Tamamlandı,2026-06-28 20:08:13
+219,219,Kredi Kartı,84771.25,Tamamlandı,2026-03-31 04:18:02
+220,220,Kapıda Ödeme,37838.61,Tamamlandı,2026-05-15 20:31:56
+221,221,Kapıda Ödeme,64865.20,Tamamlandı,2026-03-08 14:04:53
+222,222,Kredi Kartı,8172.28,Tamamlandı,2026-09-29 16:06:43
+223,223,Banka Kartı,60602.02,Tamamlandı,2026-07-24 06:56:08
+224,224,Banka Kartı,93784.47,Tamamlandı,2026-01-31 03:21:56
+225,225,Kredi Kartı,11215.02,Tamamlandı,2026-01-02 08:43:28
+226,226,Havale/EFT,10720.94,İade Edildi,2026-07-04 12:14:11
+227,227,Havale/EFT,42748.56,Tamamlandı,2026-10-18 17:45:45
+228,228,Banka Kartı,47527.94,Tamamlandı,2026-05-25 16:18:42
+229,229,Kredi Kartı,168421.86,Tamamlandı,2026-06-16 02:17:35
+230,230,Kapıda Ödeme,36170.49,Tamamlandı,2026-12-12 06:14:28
+231,231,Kredi Kartı,90555.26,Tamamlandı,2026-07-10 08:20:59
+232,232,Banka Kartı,86461.64,Tamamlandı,2025-12-24 23:31:59
+233,233,Kapıda Ödeme,62096.83,Tamamlandı,2026-06-25 11:26:08
+234,234,Havale/EFT,89522.90,Tamamlandı,2026-04-26 04:59:41
+235,235,Kredi Kartı,25276.04,Tamamlandı,2026-05-14 05:44:06
+236,236,Kapıda Ödeme,11787.49,İade Edildi,2026-11-11 11:32:16
+237,237,Kapıda Ödeme,44187.72,Tamamlandı,2026-09-04 21:10:02
+238,238,Kapıda Ödeme,66051.51,Tamamlandı,2026-10-09 15:58:35
+239,239,Kredi Kartı,70404.38,Tamamlandı,2026-02-18 05:17:05
+240,240,Banka Kartı,16230.18,Tamamlandı,2026-06-07 21:24:13
+241,241,Kredi Kartı,80809.94,Tamamlandı,2026-01-28 01:56:25
+242,242,Havale/EFT,12082.00,Tamamlandı,2026-09-09 12:08:19
+243,243,Kapıda Ödeme,41937.55,Tamamlandı,2026-07-01 14:02:59
+244,244,Banka Kartı,8728.89,Tamamlandı,2026-06-09 00:11:47
+245,245,Kredi Kartı,28351.18,Tamamlandı,2026-04-13 22:06:38
+246,246,Kapıda Ödeme,24622.60,Tamamlandı,2026-09-05 23:56:09
+247,247,Kredi Kartı,67046.14,İade Edildi,2025-12-15 14:29:42
+248,248,Havale/EFT,96115.40,Tamamlandı,2025-12-16 22:11:53
+249,249,Kredi Kartı,82688.89,Tamamlandı,2026-08-31 03:07:26
+250,250,Kredi Kartı,68434.72,Tamamlandı,2026-03-04 04:22:58
+251,251,Banka Kartı,36405.00,İade Edildi,2026-05-08 16:33:13
+252,252,Kapıda Ödeme,26588.75,Tamamlandı,2026-07-25 23:25:02
+253,253,Banka Kartı,69568.05,Tamamlandı,2026-01-20 11:03:58
+254,254,Banka Kartı,80338.72,İade Edildi,2026-04-17 17:18:48
+255,255,Kredi Kartı,71736.08,Tamamlandı,2026-05-01 18:24:22
+256,256,Kredi Kartı,73714.16,Tamamlandı,2026-08-07 07:32:03
+257,257,Havale/EFT,77676.45,Tamamlandı,2026-11-12 00:58:42
+258,258,Kapıda Ödeme,98438.81,Tamamlandı,2026-03-23 04:36:54
+259,259,Banka Kartı,18428.54,İade Edildi,2026-02-23 00:24:56
+260,260,Kapıda Ödeme,27062.59,Tamamlandı,2026-07-13 09:00:36
+261,261,Banka Kartı,64146.38,Tamamlandı,2026-03-24 09:57:33
+262,262,Banka Kartı,37926.24,Tamamlandı,2026-03-14 10:19:33
+263,263,Havale/EFT,93870.10,Tamamlandı,2026-03-26 23:05:44
+264,264,Kredi Kartı,3171.08,Tamamlandı,2026-06-13 09:17:09
+265,265,Banka Kartı,31827.56,Tamamlandı,2026-08-07 10:23:10
+266,266,Havale/EFT,29458.48,Tamamlandı,2026-04-24 13:55:10
+267,267,Kredi Kartı,31684.14,Tamamlandı,2026-05-03 10:41:22
+268,268,Kapıda Ödeme,62898.50,Tamamlandı,2026-02-21 18:13:43
+269,269,Kredi Kartı,82379.55,Tamamlandı,2026-06-24 00:54:09
+270,270,Kredi Kartı,84649.31,Tamamlandı,2026-05-25 23:27:47
+271,271,Havale/EFT,84666.47,Tamamlandı,2026-03-04 02:20:02
+272,272,Kredi Kartı,41073.07,Tamamlandı,2026-05-24 02:15:31
+273,273,Kredi Kartı,68614.03,Tamamlandı,2026-09-10 11:08:40
+274,274,Kredi Kartı,40667.67,Tamamlandı,2026-09-30 11:00:07
+275,275,Banka Kartı,19177.71,Tamamlandı,2026-05-05 22:12:24
+276,276,Banka Kartı,58275.20,Tamamlandı,2026-05-03 02:48:10
+277,277,Kapıda Ödeme,72346.68,Tamamlandı,2026-11-09 02:55:32
+278,278,Banka Kartı,83163.40,Tamamlandı,2026-05-16 21:49:24
+279,279,Havale/EFT,23177.69,Tamamlandı,2026-03-30 22:21:57
+280,280,Kapıda Ödeme,23585.01,Tamamlandı,2026-06-05 09:07:42
+281,281,Kredi Kartı,37244.10,Tamamlandı,2026-02-20 04:43:07
+282,282,Banka Kartı,30462.98,Tamamlandı,2026-07-22 05:57:15
+283,283,Kapıda Ödeme,114210.40,Tamamlandı,2026-02-01 06:20:07
+284,284,Banka Kartı,41262.09,Tamamlandı,2026-07-23 23:44:21
+285,285,Havale/EFT,16956.80,Tamamlandı,2026-09-04 18:07:28
+286,286,Havale/EFT,35503.38,Tamamlandı,2026-03-11 02:25:35
+287,287,Kapıda Ödeme,75225.92,Tamamlandı,2026-10-24 12:50:13
+288,288,Kredi Kartı,81120.61,Tamamlandı,2026-01-20 02:53:00
+289,289,Banka Kartı,42425.01,Tamamlandı,2026-09-18 06:31:02
+290,290,Kredi Kartı,3117.46,İade Edildi,2026-03-27 04:08:17
+291,291,Havale/EFT,20177.92,Tamamlandı,2026-10-20 14:40:11
+292,292,Havale/EFT,24562.94,Tamamlandı,2026-03-13 21:53:37
+293,293,Havale/EFT,84529.16,Tamamlandı,2026-07-16 00:10:28
+294,294,Banka Kartı,11571.03,İade Edildi,2026-05-29 04:36:04
+295,295,Kredi Kartı,33304.55,İade Edildi,2026-11-09 21:24:23
+296,296,Banka Kartı,58094.08,Tamamlandı,2026-05-09 06:07:15
+297,297,Kredi Kartı,48425.19,İade Edildi,2026-02-26 11:28:19
+298,298,Banka Kartı,18773.06,Tamamlandı,2026-02-06 23:23:33
+299,299,Havale/EFT,73671.24,Tamamlandı,2026-10-19 00:55:12
+300,300,Kredi Kartı,60478.50,Tamamlandı,2026-09-25 03:44:28
+301,301,Kapıda Ödeme,68530.74,Tamamlandı,2026-02-08 09:55:11
+302,302,Kredi Kartı,12754.38,Tamamlandı,2026-06-14 00:35:21
+303,303,Kredi Kartı,13755.60,Tamamlandı,2026-10-21 05:24:15
+304,304,Havale/EFT,7726.19,Tamamlandı,2025-12-16 02:50:08
+305,305,Kredi Kartı,29057.76,Tamamlandı,2026-02-18 22:07:47
+306,306,Kapıda Ödeme,25508.76,Tamamlandı,2026-05-25 00:53:18
+307,307,Havale/EFT,18741.69,Tamamlandı,2026-06-24 08:37:13
+308,308,Banka Kartı,96939.73,Tamamlandı,2026-02-02 13:23:52
+309,309,Kapıda Ödeme,58778.44,Tamamlandı,2026-11-24 05:54:53
+310,310,Kredi Kartı,37039.74,Tamamlandı,2026-11-07 04:55:08
+311,311,Kredi Kartı,42276.78,Tamamlandı,2026-08-14 06:08:02
+312,312,Kapıda Ödeme,13484.89,Tamamlandı,2026-07-01 02:53:08
+313,313,Kapıda Ödeme,23579.18,İade Edildi,2026-07-07 17:06:35
+314,314,Kredi Kartı,76351.86,Tamamlandı,2026-09-18 04:08:25
+315,315,Kredi Kartı,40410.52,Tamamlandı,2026-04-13 22:49:21
+316,316,Banka Kartı,5400.96,Tamamlandı,2026-10-13 07:51:54
+317,317,Banka Kartı,53025.26,Tamamlandı,2026-06-19 07:39:38
+318,318,Havale/EFT,15880.54,İade Edildi,2026-04-07 20:33:10
+319,319,Banka Kartı,59538.12,Tamamlandı,2026-03-19 19:16:45
+320,320,Banka Kartı,9355.36,İade Edildi,2026-07-18 15:32:30
+321,321,Kredi Kartı,14896.78,Tamamlandı,2026-11-10 17:51:00
+322,322,Banka Kartı,7868.91,Tamamlandı,2026-07-20 20:37:58
+323,323,Kapıda Ödeme,25403.99,İade Edildi,2025-12-30 20:42:53
+324,324,Kredi Kartı,8265.02,İade Edildi,2026-05-16 01:24:24
+325,325,Banka Kartı,58365.57,Tamamlandı,2026-01-19 18:32:38
+326,326,Kredi Kartı,55087.42,İade Edildi,2026-09-06 12:21:39
+327,327,Kapıda Ödeme,9897.60,İade Edildi,2026-02-13 18:29:19
+328,328,Banka Kartı,27860.40,İade Edildi,2026-01-04 15:36:41
+329,329,Banka Kartı,65213.90,İade Edildi,2026-03-06 00:19:59
+330,330,Banka Kartı,31484.48,Tamamlandı,2026-10-24 09:21:59
+331,331,Kapıda Ödeme,26649.54,Tamamlandı,2026-03-21 02:11:01
+332,332,Banka Kartı,43759.23,Tamamlandı,2026-06-15 09:42:05
+333,333,Kredi Kartı,74042.07,Tamamlandı,2026-11-03 03:48:55
+334,334,Havale/EFT,998.87,Tamamlandı,2026-08-13 22:46:25
+335,335,Kredi Kartı,63414.40,Tamamlandı,2026-01-18 17:37:52
+336,336,Havale/EFT,44901.34,Tamamlandı,2026-06-05 00:58:59
+337,337,Kredi Kartı,50034.98,Tamamlandı,2026-09-27 12:08:39
+338,338,Havale/EFT,124184.26,Tamamlandı,2026-04-21 07:15:27
+339,339,Kredi Kartı,11565.40,Tamamlandı,2026-03-23 05:15:23
+340,340,Kapıda Ödeme,21930.96,Tamamlandı,2026-05-01 12:26:33
+341,341,Banka Kartı,52808.95,İade Edildi,2026-05-01 06:20:00
+342,342,Kredi Kartı,21071.40,Tamamlandı,2026-07-17 22:52:25
+343,343,Banka Kartı,14455.43,Tamamlandı,2026-07-16 20:13:48
+344,344,Havale/EFT,13258.02,Tamamlandı,2026-12-09 05:27:13
+345,345,Kredi Kartı,62726.16,Tamamlandı,2026-10-22 21:55:41
+346,346,Kredi Kartı,35502.25,Tamamlandı,2026-03-22 10:06:33
+347,347,Kredi Kartı,37312.87,Tamamlandı,2026-04-24 23:39:10
+348,348,Banka Kartı,18202.50,Tamamlandı,2025-12-20 00:54:42
+349,349,Kapıda Ödeme,62835.46,Tamamlandı,2026-05-21 05:55:23
+350,350,Kapıda Ödeme,77562.96,Tamamlandı,2026-01-28 10:02:55
+351,351,Kredi Kartı,31446.68,Tamamlandı,2026-04-27 16:26:01
+352,352,Kredi Kartı,51820.63,Tamamlandı,2026-11-14 04:29:40
+353,353,Banka Kartı,11887.08,Tamamlandı,2026-09-02 06:13:58
+354,354,Kredi Kartı,80886.35,Tamamlandı,2026-08-04 12:24:40
+355,355,Kapıda Ödeme,45040.41,Tamamlandı,2026-02-27 14:27:27
+356,356,Kredi Kartı,28378.96,Tamamlandı,2026-07-24 08:42:01
+357,357,Havale/EFT,56802.72,Tamamlandı,2026-07-23 23:45:32
+358,358,Banka Kartı,44173.43,Tamamlandı,2026-08-21 17:13:09
+359,359,Kredi Kartı,506.32,Tamamlandı,2026-08-21 10:22:22
+360,360,Havale/EFT,55881.32,Tamamlandı,2026-07-09 10:38:31
+361,361,Kredi Kartı,8703.63,İade Edildi,2026-02-18 02:51:13
+362,362,Banka Kartı,18210.74,İade Edildi,2026-10-11 09:02:30
+363,363,Kapıda Ödeme,26003.62,Tamamlandı,2026-04-01 20:46:46
+364,364,Banka Kartı,55900.80,Tamamlandı,2026-04-29 05:53:25
+365,365,Kredi Kartı,42606.79,Tamamlandı,2026-04-17 14:05:42
+366,366,Havale/EFT,28978.01,İade Edildi,2026-08-30 18:38:46
+367,367,Banka Kartı,97137.26,İade Edildi,2026-06-28 13:43:19
+368,368,Kapıda Ödeme,31288.28,Tamamlandı,2026-06-19 15:48:18
+369,369,Kredi Kartı,111467.16,Tamamlandı,2026-10-09 05:10:31
+370,370,Kapıda Ödeme,15737.82,Tamamlandı,2026-09-24 08:57:21
+371,371,Kapıda Ödeme,33718.45,Tamamlandı,2026-06-03 21:43:30
+372,372,Kapıda Ödeme,13196.59,Tamamlandı,2026-11-22 20:00:35
+373,373,Kredi Kartı,27018.32,İade Edildi,2026-01-11 18:50:43
+374,374,Banka Kartı,50737.33,Tamamlandı,2026-05-09 07:52:24
+375,375,Kredi Kartı,48196.48,Tamamlandı,2026-08-07 15:47:44
+376,376,Kredi Kartı,12310.20,Tamamlandı,2026-04-02 14:37:40
+377,377,Kredi Kartı,25328.90,Tamamlandı,2026-06-10 10:31:02
+378,378,Havale/EFT,39979.32,Tamamlandı,2026-08-14 16:01:08
+379,379,Kredi Kartı,171306.65,Tamamlandı,2026-02-06 14:07:09
+380,380,Kredi Kartı,80599.49,İade Edildi,2026-11-14 12:46:58
+381,381,Havale/EFT,95951.05,Tamamlandı,2026-02-15 09:57:07
+382,382,Kapıda Ödeme,72511.12,Tamamlandı,2026-08-18 02:40:46
+383,383,Kapıda Ödeme,81671.02,Tamamlandı,2026-10-22 00:30:16
+384,384,Kredi Kartı,31517.76,Tamamlandı,2026-12-07 22:54:14
+385,385,Kapıda Ödeme,20459.21,Tamamlandı,2026-04-22 08:43:20
+386,386,Kredi Kartı,40565.92,Tamamlandı,2026-05-25 03:38:59
+387,387,Kredi Kartı,71705.90,Tamamlandı,2026-08-14 11:55:47
+388,388,Kredi Kartı,74215.14,Tamamlandı,2026-08-07 03:10:46
+389,389,Havale/EFT,38263.14,Tamamlandı,2026-07-22 08:05:02
+390,390,Banka Kartı,52057.01,Tamamlandı,2026-05-18 12:47:26
+391,391,Kredi Kartı,137308.34,Tamamlandı,2026-11-07 00:21:51
+392,392,Kapıda Ödeme,86787.22,Tamamlandı,2026-11-29 14:34:10
+393,393,Banka Kartı,112935.91,Tamamlandı,2026-01-09 01:00:39
+394,394,Havale/EFT,64800.96,Tamamlandı,2026-01-12 01:24:44
+395,395,Havale/EFT,14608.88,Tamamlandı,2026-02-13 05:58:49
+396,396,Havale/EFT,21366.41,Tamamlandı,2026-04-24 18:51:28
+397,397,Havale/EFT,55536.48,Tamamlandı,2026-03-10 23:10:53
+398,398,Kapıda Ödeme,28828.30,Tamamlandı,2026-04-13 01:54:02
+399,399,Kapıda Ödeme,40527.48,Tamamlandı,2026-04-14 09:33:19
+400,400,Kredi Kartı,64399.70,Tamamlandı,2026-08-22 22:33:33
+401,401,Kredi Kartı,52355.59,İade Edildi,2026-04-04 11:40:26
+402,402,Kredi Kartı,27940.59,Tamamlandı,2026-09-14 05:45:23
+403,403,Havale/EFT,52491.29,Tamamlandı,2026-03-26 05:03:35
+404,404,Banka Kartı,5482.74,Tamamlandı,2026-08-04 10:37:59
+405,405,Havale/EFT,15216.71,Tamamlandı,2026-08-19 16:33:24
+406,406,Kredi Kartı,72477.94,Tamamlandı,2026-05-14 21:56:49
+407,407,Kapıda Ödeme,54153.76,Tamamlandı,2026-03-27 16:15:07
+408,408,Kredi Kartı,6155.10,Tamamlandı,2026-11-22 01:55:26
+409,409,Havale/EFT,57302.74,Tamamlandı,2026-06-03 02:47:24
+410,410,Havale/EFT,57791.46,Tamamlandı,2026-10-11 15:14:32
+411,411,Kredi Kartı,51459.78,Tamamlandı,2026-11-12 09:58:33
+412,412,Havale/EFT,87386.10,İade Edildi,2026-12-11 22:00:21
+413,413,Kapıda Ödeme,15216.71,Tamamlandı,2026-05-02 08:58:42
+414,414,Havale/EFT,23574.98,Tamamlandı,2026-09-28 18:55:41
+415,415,Kredi Kartı,11344.77,Tamamlandı,2026-07-28 06:31:32
+416,416,Havale/EFT,65277.74,Tamamlandı,2026-07-02 15:30:34
+417,417,Kredi Kartı,33965.04,Tamamlandı,2026-06-05 05:01:53
+418,418,Kredi Kartı,10605.11,Tamamlandı,2026-05-22 02:41:41
+419,419,Kredi Kartı,51843.68,Tamamlandı,2026-02-15 07:33:18
+420,420,Kapıda Ödeme,134453.18,Tamamlandı,2026-02-21 17:58:50
+421,421,Havale/EFT,144658.48,Tamamlandı,2026-11-09 01:52:07
+422,422,Banka Kartı,26513.00,İade Edildi,2025-12-21 07:21:18
+423,423,Kredi Kartı,67023.28,İade Edildi,2026-01-29 21:29:38
+424,424,Kapıda Ödeme,98449.99,Tamamlandı,2026-09-20 23:22:05
+425,425,Kredi Kartı,41652.36,Tamamlandı,2026-03-13 10:55:17
+426,426,Kredi Kartı,10496.46,Tamamlandı,2026-08-26 10:32:05
+427,427,Kredi Kartı,379.74,Tamamlandı,2026-03-20 01:33:27
+428,428,Havale/EFT,94453.63,Tamamlandı,2026-12-12 13:32:55
+429,429,Kredi Kartı,47390.56,İade Edildi,2026-09-27 05:27:30
+430,430,Banka Kartı,30433.42,Tamamlandı,2026-09-10 11:00:23
+431,431,Kapıda Ödeme,29973.20,Tamamlandı,2026-09-29 12:07:07
+432,432,Kredi Kartı,14986.60,Tamamlandı,2026-01-12 10:17:42
+433,433,Banka Kartı,81573.64,Tamamlandı,2026-03-04 02:42:22
+434,434,Kapıda Ödeme,48448.64,Tamamlandı,2026-02-15 03:45:21
+435,435,Banka Kartı,16972.84,İade Edildi,2026-05-15 12:46:16
+436,436,Kredi Kartı,23721.21,Tamamlandı,2026-01-21 08:09:16
+437,437,Banka Kartı,115300.14,Tamamlandı,2026-01-18 10:39:47
+438,438,Kredi Kartı,97593.05,Tamamlandı,2026-01-06 02:37:34
+439,439,Banka Kartı,46682.92,Tamamlandı,2026-12-11 03:35:16
+440,440,Kredi Kartı,67098.74,Tamamlandı,2026-11-18 14:01:53
+441,441,Kredi Kartı,13995.28,Tamamlandı,2026-06-14 02:26:58
+442,442,Havale/EFT,39011.78,Tamamlandı,2026-07-13 07:48:40
+443,443,Kapıda Ödeme,100957.24,İade Edildi,2026-01-02 05:43:40
+444,444,Kredi Kartı,16944.09,Tamamlandı,2025-12-22 13:46:37
+445,445,Kredi Kartı,57456.83,Tamamlandı,2026-10-07 17:39:40
+446,446,Banka Kartı,93626.32,İade Edildi,2026-05-15 12:27:48
+447,447,Kredi Kartı,88142.16,Tamamlandı,2026-07-03 19:54:43
+448,448,Banka Kartı,56284.49,İade Edildi,2026-10-05 10:19:17
+449,449,Kredi Kartı,20826.18,Tamamlandı,2026-01-13 15:59:45
+450,450,Kredi Kartı,49783.19,Tamamlandı,2026-01-21 16:43:17
+451,451,Kapıda Ödeme,69575.04,Tamamlandı,2026-03-24 06:16:16
+452,452,Havale/EFT,4619.11,Tamamlandı,2026-08-09 09:10:07
+453,453,Kredi Kartı,53760.00,Tamamlandı,2026-02-10 15:18:03
+454,454,Kredi Kartı,26803.99,Tamamlandı,2026-01-14 01:52:36
+455,455,Kredi Kartı,7467.05,Tamamlandı,2026-08-23 15:31:18
+456,456,Banka Kartı,19809.48,Tamamlandı,2026-12-09 03:05:00
+457,457,Kapıda Ödeme,19629.10,İade Edildi,2026-11-21 05:13:48
+458,458,Kapıda Ödeme,11215.02,Tamamlandı,2026-05-12 17:40:09
+459,459,Kredi Kartı,97435.04,Tamamlandı,2026-04-11 11:34:57
+460,460,Kredi Kartı,20762.80,Tamamlandı,2026-03-11 09:47:29
+461,461,Kredi Kartı,88487.85,Tamamlandı,2026-03-18 09:56:30
+462,462,Havale/EFT,39560.32,Tamamlandı,2026-09-24 18:54:23
+463,463,Banka Kartı,11351.15,İade Edildi,2026-04-01 16:44:42
+464,464,Havale/EFT,61090.76,Tamamlandı,2026-06-02 10:35:38
+465,465,Havale/EFT,130483.35,Tamamlandı,2026-08-12 15:15:45
+466,466,Kapıda Ödeme,28924.20,Tamamlandı,2026-01-30 10:16:56
+467,467,Havale/EFT,34067.82,Tamamlandı,2026-02-01 07:37:51
+468,468,Banka Kartı,69903.70,Tamamlandı,2026-07-04 21:38:02
+469,469,Banka Kartı,152288.11,Tamamlandı,2026-11-02 23:35:30
+470,470,Banka Kartı,33861.29,Tamamlandı,2026-02-16 14:13:18
+471,471,Kredi Kartı,19093.79,Tamamlandı,2025-12-23 10:20:37
+472,472,Havale/EFT,40923.39,Tamamlandı,2025-12-25 23:42:29
+473,473,Kredi Kartı,72120.93,İade Edildi,2026-08-27 00:45:58
+474,474,Kredi Kartı,87324.62,İade Edildi,2026-04-29 22:02:29
+475,475,Kredi Kartı,100053.04,Tamamlandı,2026-11-11 11:15:31
+476,476,Banka Kartı,87320.08,Tamamlandı,2026-12-02 18:59:50
+477,477,Banka Kartı,29748.86,İade Edildi,2026-04-17 15:08:10
+478,478,Kredi Kartı,127069.32,Tamamlandı,2026-11-12 23:21:05
+479,479,Kredi Kartı,28166.78,İade Edildi,2026-06-15 06:07:26
+480,480,Kredi Kartı,55791.60,Tamamlandı,2026-06-11 18:35:57
+481,481,Kredi Kartı,6877.80,Tamamlandı,2026-11-15 13:24:02
+482,482,Havale/EFT,55259.54,Tamamlandı,2026-07-10 06:39:00
+483,483,Kredi Kartı,54668.64,Tamamlandı,2026-12-10 09:32:40
+484,484,Kredi Kartı,20633.40,Tamamlandı,2026-03-28 03:07:37
+485,485,Kapıda Ödeme,70625.11,Tamamlandı,2026-07-13 08:51:12
+486,486,Banka Kartı,60717.76,İade Edildi,2026-06-03 02:17:46
+487,487,Banka Kartı,37352.67,Tamamlandı,2026-02-02 19:24:10
+488,488,Banka Kartı,69371.73,Tamamlandı,2026-09-09 06:21:26
+489,489,Kredi Kartı,102066.49,İade Edildi,2026-07-09 18:33:55
+490,490,Banka Kartı,33763.53,İade Edildi,2026-02-19 02:08:31
+491,491,Kredi Kartı,54566.69,İade Edildi,2026-07-29 18:59:04
+492,492,Havale/EFT,61534.74,Tamamlandı,2026-08-01 09:55:46
+493,493,Kredi Kartı,42536.81,Tamamlandı,2026-06-07 15:20:03
+494,494,Kapıda Ödeme,41018.81,Tamamlandı,2026-08-14 09:49:49
+495,495,Kredi Kartı,2700.48,Tamamlandı,2026-09-29 04:24:11
+496,496,Kredi Kartı,5268.74,Tamamlandı,2026-08-16 06:36:12
+497,497,Kredi Kartı,22479.90,Tamamlandı,2026-11-18 01:00:41
+498,498,Havale/EFT,151456.78,İade Edildi,2026-07-19 08:45:28
+499,499,Kapıda Ödeme,18859.93,Tamamlandı,2026-05-30 06:19:27
+500,500,Kapıda Ödeme,37505.51,İade Edildi,2026-07-03 15:02:25
+501,501,Kredi Kartı,48363.08,Tamamlandı,2026-08-17 19:17:02
+502,502,Kredi Kartı,70690.20,Tamamlandı,2026-08-17 16:52:37
+503,503,Kredi Kartı,74705.28,Tamamlandı,2026-07-07 15:16:13
+504,504,Banka Kartı,30472.60,Tamamlandı,2026-04-11 14:17:39
+505,505,Kapıda Ödeme,37778.63,Tamamlandı,2026-11-30 07:49:10
+506,506,Banka Kartı,56652.59,Tamamlandı,2026-04-26 03:53:06
+507,507,Kredi Kartı,26727.39,Tamamlandı,2026-06-17 09:21:39
+508,508,Kredi Kartı,58916.96,Tamamlandı,2026-07-09 22:06:48
+509,509,Havale/EFT,737.56,Tamamlandı,2026-03-10 13:01:56
+510,510,Banka Kartı,105325.44,İade Edildi,2026-10-20 20:27:43
+511,511,Banka Kartı,53081.48,Tamamlandı,2026-01-16 02:44:46
+512,512,Kapıda Ödeme,20186.08,Tamamlandı,2026-06-01 22:28:43
+513,513,Havale/EFT,57080.70,İade Edildi,2026-04-10 21:34:54
+514,514,Kapıda Ödeme,73570.39,Tamamlandı,2026-05-03 09:23:23
+515,515,Havale/EFT,55536.48,Tamamlandı,2026-05-21 10:03:36
+516,516,Kredi Kartı,54823.30,Tamamlandı,2026-03-23 05:37:09
+517,517,Kredi Kartı,84426.17,İade Edildi,2026-02-10 19:26:06
+518,518,Kredi Kartı,29233.17,Tamamlandı,2026-04-09 05:32:49
+519,519,Kredi Kartı,62488.89,Tamamlandı,2025-12-16 10:25:47
+520,520,Kredi Kartı,32314.40,İade Edildi,2025-12-12 08:54:11
+521,521,Kredi Kartı,94855.71,Tamamlandı,2026-07-03 13:42:13
+522,522,Kredi Kartı,2797.60,Tamamlandı,2026-10-24 23:55:59
+523,523,Kredi Kartı,51684.38,İade Edildi,2026-10-02 19:50:59
+524,524,Havale/EFT,40041.56,Tamamlandı,2026-11-06 15:28:36
+525,525,Havale/EFT,29137.20,İade Edildi,2026-02-03 06:27:18
+526,526,Havale/EFT,43153.36,Tamamlandı,2026-04-24 21:16:57
+527,527,Kredi Kartı,506.32,İade Edildi,2026-04-02 16:51:39
+528,528,Banka Kartı,34467.42,Tamamlandı,2026-06-12 13:17:05
+529,529,Havale/EFT,47502.69,Tamamlandı,2026-07-08 03:31:34
+530,530,Kredi Kartı,21387.29,Tamamlandı,2025-12-15 13:33:50
+531,531,Kapıda Ödeme,15216.71,Tamamlandı,2026-09-05 10:31:25
+532,532,Banka Kartı,108715.52,Tamamlandı,2026-12-05 10:31:47
+533,533,Banka Kartı,44331.02,Tamamlandı,2026-06-21 09:10:43
+534,534,Havale/EFT,47984.44,Tamamlandı,2026-10-01 17:33:33
+535,535,Banka Kartı,35615.99,Tamamlandı,2026-06-15 14:37:50
+536,536,Kapıda Ödeme,96296.06,Tamamlandı,2026-04-07 16:36:56
+537,537,Banka Kartı,130510.94,Tamamlandı,2025-12-15 21:09:56
+538,538,Havale/EFT,9024.66,Tamamlandı,2026-10-05 18:27:43
+539,539,Kredi Kartı,62534.40,Tamamlandı,2026-05-28 11:59:29
+540,540,Kapıda Ödeme,6851.73,Tamamlandı,2026-10-18 05:36:51
+541,541,Banka Kartı,46632.39,Tamamlandı,2026-04-05 02:16:48
+542,542,Banka Kartı,18184.55,İade Edildi,2026-08-01 04:31:18
+543,543,Havale/EFT,101440.98,Tamamlandı,2026-03-12 03:07:39
+544,544,Kapıda Ödeme,150586.82,Tamamlandı,2026-10-17 18:27:15
+545,545,Havale/EFT,4569.08,Tamamlandı,2025-12-15 03:19:13
+546,546,Kredi Kartı,4961.32,Tamamlandı,2026-07-13 05:45:06
+547,547,Kredi Kartı,23187.32,Tamamlandı,2026-05-06 10:39:26
+548,548,Kapıda Ödeme,15743.96,Tamamlandı,2026-02-23 13:39:11
+549,549,Kredi Kartı,89168.39,Tamamlandı,2026-05-21 05:42:02
+550,550,Kapıda Ödeme,134498.44,İade Edildi,2026-11-19 22:23:26

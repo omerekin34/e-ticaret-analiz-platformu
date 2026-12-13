@@ -1,0 +1,5 @@
+.env
+.env.local
+source-code/.env.local
+source-code/node_modules/
+source-code/.next/

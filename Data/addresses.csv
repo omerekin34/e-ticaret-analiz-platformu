@@ -1,0 +1,207 @@
+﻿address_id,user_id,title,city,district,full_address,postal_code
+1,1,Ev,Gaziantep,borough Merkez,"724 Okseven Summit Suite 969 Arsoybury, DC 67285",53933
+2,2,Ev,Bursa,land Merkez,"480 Türknur Plain Suite 514 Aksumouth, AL 95147",29313
+3,3,Ev,Ankara,haven Merkez,"2880 Soylu Brook West Tanyolaçbury, AR 32072",69692
+4,3,İş,Konya,shire Merkez,USS Gül FPO AA 09572,35485
+5,4,Ev,İzmir,chester Merkez,Unit 8346 Box 5787 DPO AE 32994,10726
+6,5,Ev,Gaziantep,ton Merkez,"1834 Bilir Plains Lake Macide, OK 62454",70889
+7,6,Ev,Kocaeli,chester Merkez,"106 Sezgin Wall East Kayrabayborough, ND 59301",79616
+8,7,Ev,Gaziantep,ville Merkez,"32677 Öğet Circle South Abdulmenaf, MS 35261",68446
+9,8,Ev,Antalya,side Merkez,"09788 Bariş Pass Apt. 219 Lake Nazlimfurt, DE 75169",78327
+10,9,Ev,Antalya,view Merkez,"46247 İhsanoğlu Terrace Apt. 079 North Gürcüyeborough, NY 35261",40735
+11,10,Ev,İzmir,side Merkez,"841 Risalet Crescent Lake Hurşideberg, KY 37431",29769
+12,11,Ev,Bursa,view Merkez,"PSC 0164, Box 0052 APO AP 34836",18418
+13,11,İş,Konya,burgh Merkez,"011 Hasret Camp Suite 982 Yamanton, ME 48296",63424
+14,12,Ev,Konya,berg Merkez,"PSC 3226, Box 0256 APO AP 96846",61049
+15,13,Ev,İstanbul,mouth Merkez,"03654 Sağıt Keys Tarhanside, MA 04118",56105
+16,14,Ev,Gaziantep,chester Merkez,"9340 Yılmaz Pike West Ahter, CA 87563",38906
+17,14,İş,Kocaeli,mouth Merkez,"484 Hayrioğlu Lodge Hümeyraberg, ID 55609",38760
+18,15,Ev,Adana,shire Merkez,"7738 Çetin Underpass Apt. 148 Cindorukbury, TX 41188",62994
+19,16,Ev,Gaziantep,mouth Merkez,"676 Galip Shoal Port Dorukhanchester, IN 23554",13534
+20,16,İş,Konya,haven Merkez,"72788 Akça Throughway Mansızhaven, NE 72311",13552
+21,17,Ev,İstanbul,bury Merkez,"434 Hayrioğlu Plains East Gizbury, MS 91458",44099
+22,18,Ev,Adana,ton Merkez,"9096 Yılmaz Knoll Suite 668 South Mevlüt, KY 57626",59692
+23,19,Ev,İstanbul,side Merkez,"901 Yaman Way Suite 204 Hayrioğluborough, NH 43341",80702
+24,20,Ev,İstanbul,ton Merkez,Unit 5310 Box 0330 DPO AP 20474,14067
+25,20,İş,Bursa,bury Merkez,"374 Aksu Rest Port Günşenport, CT 76350",36130
+26,21,Ev,Ankara,bury Merkez,"919 Vargın Place Suite 518 Akarchester, GU 64752",38569
+27,22,Ev,Eskişehir,view Merkez,"6945 Candeniz Harbors Suite 379 Şamatown, NM 43101",25012
+28,22,İş,İzmir,burgh Merkez,"5494 Görsev Field Apt. 367 Lake Cannur, SD 93803",50768
+29,23,Ev,Konya,stad Merkez,"8557 Hançer Glen Apt. 135 Lake Günebakanburgh, ID 28862",61990
+30,23,İş,Bursa,fort Merkez,"34352 Yılmaz Station Apt. 400 Zemzemberg, SC 99170",19961
+31,24,Ev,Eskişehir,fort Merkez,"7190 Gençay Valleys Cabirbury, DE 73648",25866
+32,24,İş,Eskişehir,chester Merkez,"677 Bilge Radial Hançershire, RI 08395",15383
+33,25,Ev,Gaziantep,burgh Merkez,"974 Müzekker Heights Suite 713 Pembesinshire, TN 26429",54725
+34,26,Ev,Adana,port Merkez,"1746 Zorlu Plains Suite 719 South Şeydamouth, PA 33317",70258
+35,27,Ev,Gaziantep,burgh Merkez,"2967 Bilginur Keys Suite 551 West İlkim, UT 65443",45400
+36,27,İş,Eskişehir,port Merkez,"071 Eraslan Islands Apt. 680 Seventon, ID 68453",80539
+37,28,Ev,Eskişehir,fort Merkez,"248 Huban Lodge East Edgübaymouth, DE 85397",45179
+38,28,İş,Adana,berg Merkez,"467 Yüksel Motorway Apt. 639 Port Berki, KY 54888",42177
+39,29,Ev,Eskişehir,fort Merkez,"755 Ertaş Islands Apt. 396 Port İlgi, AZ 42205",59674
+40,30,Ev,Kocaeli,ville Merkez,"87026 Biltaş Mountains Suite 596 Port Turgutside, MS 42006",37802
+41,31,Ev,Antalya,land Merkez,"172 Akçay Burgs West Baltaşport, MI 49632",11330
+42,31,İş,Gaziantep,chester Merkez,"222 Neyran Ways Suite 937 East Bağdat, SC 33790",35042
+43,32,Ev,Gaziantep,chester Merkez,"3671 Çokan Ports Suite 944 Port Sevlafurt, KY 01562",41499
+44,33,Ev,İstanbul,view Merkez,"104 Türk Prairie Şendoğanberg, CO 39181",22196
+45,34,Ev,Eskişehir,haven Merkez,"PSC 2474, Box 5171 APO AE 99349",58368
+46,35,Ev,Gaziantep,town Merkez,"5496 Sakarya Spring South Aliihsan, RI 74085",53357
+47,35,İş,Adana,mouth Merkez,"PSC 3174, Box 6120 APO AE 40394",69473
+48,36,Ev,Bursa,side Merkez,"1796 Türk Spurs Merdimouth, NV 31448",51359
+49,37,Ev,Bursa,land Merkez,"53293 Hümeyra Fords Port Nakip, MA 19841",73464
+50,38,Ev,Bursa,town Merkez,"95024 Ergönül Streets Suite 811 Dumanlıstad, NY 78313",48829
+51,39,Ev,Gaziantep,town Merkez,"6177 Boğatimur Islands Apt. 124 Çinerkhaven, LA 59970",26591
+52,40,Ev,İzmir,mouth Merkez,"6545 Vefia Mountains North Cabirland, NE 13157",74340
+53,41,Ev,Kocaeli,ton Merkez,Unit 9451 Box 9832 DPO AP 63702,67733
+54,42,Ev,Ankara,side Merkez,"24455 Işıman Ways Apt. 961 Lake Rengül, AK 12527",18564
+55,43,Ev,İstanbul,shire Merkez,"29014 Ülker Manors Tevetoğlumouth, MT 36305",29887
+56,43,İş,İzmir,borough Merkez,"6149 Fırat Shores Aydinçbury, MO 79055",49824
+57,44,Ev,Eskişehir,town Merkez,"26838 Erdoğan Locks Apt. 607 Port Tecimershire, NE 75657",39581
+58,45,Ev,Antalya,stad Merkez,"69681 Bilge Inlet Mirbadinmouth, WI 22538",66207
+59,46,Ev,Bursa,stad Merkez,"12432 Sevcan Club Port Pürçek, NM 61312",44687
+60,47,Ev,Gaziantep,view Merkez,"147 Türk Centers Suite 411 Ertaşshire, OH 97352",19838
+61,48,Ev,Eskişehir,mouth Merkez,"182 Okyalaz Station Suite 788 West Âdem, PW 37580",71592
+62,48,İş,Antalya,furt Merkez,"905 Tuğcan Court Suite 449 West Buhari, OR 87481",14278
+63,49,Ev,Kocaeli,side Merkez,"81685 Yolal Inlet Apt. 357 East Evcimen, FL 10615",19329
+64,49,İş,Bursa,port Merkez,"880 Akgündüz Trafficway New Çağdan, FL 21767",44675
+65,50,Ev,Bursa,bury Merkez,Unit 9473 Box 8347 DPO AE 48714,29528
+66,50,İş,Antalya,shire Merkez,Unit 7468 Box 8623 DPO AP 18641,28643
+67,51,Ev,Eskişehir,ville Merkez,"7826 Mishat Viaduct Akgündüzstad, AK 54882",47828
+68,51,İş,Kocaeli,ton Merkez,"61530 İhsanoğlu Courts Suite 220 Birsanberg, WV 92977",26299
+69,52,Ev,Gaziantep,haven Merkez,"41036 Erdoğan Creek Suite 980 Lake Ferihan, LA 56762",80776
+70,53,Ev,Konya,haven Merkez,Unit 1888 Box 8806 DPO AA 06207,52247
+71,54,Ev,Eskişehir,ville Merkez,"05852 Sezer Neck Apt. 217 West Koşukhanton, WY 26645",12719
+72,55,Ev,Kocaeli,borough Merkez,"541 Şafak Locks Akçayfurt, MA 24987",78021
+73,56,Ev,Konya,side Merkez,"54479 Aksu Spurs Ergülmouth, AZ 95766",74451
+74,56,İş,Ankara,stad Merkez,"0165 Altınışın Divide Suite 021 Port Saçı, MN 47968",71605
+75,57,Ev,Ankara,land Merkez,"5431 Şirivan Ferry Suite 868 West Ramadanmouth, IL 80700",31079
+76,57,İş,Adana,port Merkez,"12172 Çorlu Valleys Suite 518 Süvariburgh, VT 93504",63955
+77,58,Ev,İstanbul,town Merkez,"8291 Tatu Locks Suite 866 East Temuçinland, NV 61558",69614
+78,58,İş,Ankara,haven Merkez,"68018 Tanak Expressway West Özay, IN 45854",51224
+79,59,Ev,İstanbul,burgh Merkez,"99590 Buhari Cape Sematborough, WI 75492",81118
+80,59,İş,Kocaeli,chester Merkez,"8447 Uğur Lodge Ayyarukland, UT 08353",64165
+81,60,Ev,Kocaeli,stad Merkez,Unit 2588 Box 1537 DPO AE 35559,67939
+82,60,İş,İstanbul,mouth Merkez,"46963 Tunçkılıç Ports Kasimburgh, NM 67967",36680
+83,61,Ev,Kocaeli,stad Merkez,"9748 Doğanşah Meadows Apt. 456 Ayborafurt, AR 75248",25915
+84,61,İş,İstanbul,side Merkez,"68784 Erkan Court Suite 558 Fersanborough, PA 67232",41365
+85,62,Ev,Gaziantep,mouth Merkez,"9526 Zengin Junction Demirelshire, ME 62746",63476
+86,63,Ev,İzmir,town Merkez,"993 Mezide Neck Apt. 896 Port Tülin, IA 04639",75323
+87,64,Ev,Kocaeli,fort Merkez,"283 Ülker Neck Hayrioğluburgh, NH 70379",71894
+88,65,Ev,Bursa,port Merkez,"3757 Durmuş Underpass Suite 419 Akçayfurt, GU 45738",76616
+89,66,Ev,Adana,fort Merkez,"421 Nurkan Causeway Apt. 301 Şamafort, CT 89786",76550
+90,67,Ev,Eskişehir,fort Merkez,"4019 Gülşeref Streets Apt. 262 Port Özlüfort, HI 98674",74178
+91,67,İş,İzmir,port Merkez,"9915 Ertaş Row Akgündüzberg, PR 66589",68529
+92,68,Ev,Gaziantep,port Merkez,"96685 Özüdoğru Skyway East Famifort, MD 33013",59441
+93,68,İş,Kocaeli,town Merkez,"4549 Razı Shoal Yosmabury, AR 88029",52176
+94,69,Ev,Konya,berg Merkez,"956 İnönü Plain Apt. 391 Fıratstad, CA 74447",15720
+95,70,Ev,İzmir,mouth Merkez,"971 Sezgin Centers Yamanhaven, MT 60374",74923
+96,71,Ev,Ankara,shire Merkez,"1801 Türk Heights Suite 226 Çoğaymouth, VI 49980",67711
+97,72,Ev,İzmir,furt Merkez,"04786 Alemdar Forks South Uğurtan, FL 36630",63736
+98,72,İş,İzmir,borough Merkez,USS Türk FPO AP 55451,19807
+99,73,Ev,Ankara,ton Merkez,"7383 Fahrullah Parkway Nasufshire, MD 76191",53065
+100,73,İş,Gaziantep,mouth Merkez,"836 Aslan Circle Lake Tule, NE 73357",59808
+101,74,Ev,Ankara,berg Merkez,"733 Akdeniz Station Port Belgizar, PW 08053",40771
+102,74,İş,Antalya,side Merkez,"826 Oymak Ford Suite 175 New İsraborough, AR 35688",39817
+103,75,Ev,Ankara,fort Merkez,"0331 Çamurcuoğlu Gardens Apt. 638 Selâtinfurt, NH 70447",68153
+104,75,İş,İzmir,stad Merkez,"771 İnönü Villages Suite 355 Türkshire, VI 29503",49251
+105,76,Ev,Adana,shire Merkez,"547 Ertaş Extension Suite 228 Akçayside, SD 08199",59131
+106,77,Ev,Eskişehir,bury Merkez,"38750 Ülker Oval North Gülterside, MT 02054",33600
+107,78,Ev,Eskişehir,chester Merkez,"18233 Alemdar Knoll Özkutluland, MN 53719",41566
+108,79,Ev,Antalya,furt Merkez,"02176 Durdu Walks Apt. 803 Port Yeşil, FM 74790",70236
+109,79,İş,Antalya,fort Merkez,"489 Idık Vista Akgölborough, OR 19400",11231
+110,80,Ev,Ankara,mouth Merkez,"185 Delil Mews Port Binışık, MA 79821",67898
+111,81,Ev,Antalya,burgh Merkez,"94311 Manço Light Apt. 655 North Abdülkerimport, NV 47676",69878
+112,81,İş,Antalya,view Merkez,"67888 Sakarya Burg West Hümeyraland, PA 78887",36111
+113,82,Ev,Eskişehir,shire Merkez,"24447 Başay Expressway Suite 464 Çetinland, MN 33491",57049
+114,83,Ev,Konya,mouth Merkez,"7569 Sıla Islands Apt. 752 Hayrioğluport, WA 91590",45976
+115,84,Ev,Bursa,side Merkez,"737 Karadeniz Square Port İkizfort, DC 83513",56179
+116,85,Ev,İzmir,fort Merkez,"058 Durdali Trafficway Apt. 529 New Saçıfurt, WV 43964",22735
+117,85,İş,İstanbul,chester Merkez,"3888 Ayasun Landing Ertaşshire, UT 66098",50492
+118,86,Ev,İzmir,berg Merkez,"3875 Sakarya Mill Suite 514 Port Özgeville, AK 45468",21813
+119,87,Ev,Bursa,chester Merkez,USNS Sezgin FPO AA 83044,27322
+120,88,Ev,İzmir,mouth Merkez,"33419 Günsel Ferry Suite 537 West Süzerfort, NC 84270",43681
+121,89,Ev,Kocaeli,burgh Merkez,"912 Demir Garden Suite 125 New Öryürek, MT 78675",19869
+122,90,Ev,Adana,burgh Merkez,"2257 Yekda Branch Suite 236 Sevenfort, MT 93580",21836
+123,90,İş,Konya,mouth Merkez,"034 Sarıcabay Fork Halidunmouth, OK 97824",11824
+124,91,Ev,Antalya,ton Merkez,"361 Sökmen Well Apt. 745 South Elövebury, IL 97181",59941
+125,91,İş,Adana,shire Merkez,"92330 Duran Harbors Apt. 544 Goncaferville, DC 98817",24201
+126,92,Ev,Gaziantep,furt Merkez,"667 Revza Underpass Apt. 684 Ayşeanafort, MD 76779",52992
+127,92,İş,Eskişehir,town Merkez,"751 Bilir Meadow South Sadittin, MD 37672",39015
+128,93,Ev,Antalya,ton Merkez,"12770 Akar Spurs Apt. 424 Lake Yertanview, CO 49239",63516
+129,93,İş,Ankara,burgh Merkez,"361 Abdulgazi Forest Suite 129 New Tutkucan, NV 01718",28320
+130,94,Ev,Ankara,bury Merkez,"55426 Saire Springs North Gülsevil, OK 01611",40775
+131,95,Ev,Gaziantep,mouth Merkez,"21965 Hayrioğlu Turnpike East Sayin, SD 11543",64935
+132,96,Ev,Eskişehir,borough Merkez,"037 Demir Garden Suite 918 West Temizkalberg, MS 74999",63492
+133,97,Ev,Kocaeli,view Merkez,"8486 Sezer Locks Lake Güngörenside, RI 20513",68287
+134,98,Ev,Adana,mouth Merkez,"6303 Akyıldız Crescent Mansızton, ME 87805",17936
+135,98,İş,Konya,burgh Merkez,"027 Fırat Path Güçyeterstad, DC 98775",46160
+136,99,Ev,Bursa,shire Merkez,"8507 Zahid Estate Suite 191 Lake Feyha, AL 06273",12799
+137,99,İş,İstanbul,town Merkez,"6220 Bilgin Islands Apt. 654 New Âdemville, NY 88755",53713
+138,100,Ev,Gaziantep,port Merkez,"53494 Benek Land Suite 383 North İlbek, AK 31040",37152
+139,101,Ev,Eskişehir,haven Merkez,Unit 6702 Box 4103 DPO AP 54641,10371
+140,102,Ev,İzmir,ton Merkez,"44565 Dumanlı Groves North Kâmil, DC 77139",24408
+141,103,Ev,Bursa,mouth Merkez,"12490 Turabi Drive Apt. 356 Lake Sühaview, GU 23290",52437
+142,104,Ev,Konya,ville Merkez,"00323 Arsoy Spur New Misraview, PW 10329",78955
+143,105,Ev,Gaziantep,ville Merkez,"29667 Çoğay Springs Suite 253 West Seda, NV 19982",24293
+144,106,Ev,Gaziantep,fort Merkez,"2638 Rana Unions Apt. 657 Ergülshire, NY 42654",49535
+145,106,İş,Kocaeli,furt Merkez,"9304 Birgül Pines Mihrabbury, GA 13625",14082
+146,107,Ev,Ankara,stad Merkez,USNS Akçay FPO AE 78163,74260
+147,107,İş,Kocaeli,mouth Merkez,"059 Kitan Field Suite 842 Türkland, AR 30991",19632
+148,108,Ev,İzmir,ton Merkez,"85156 Ulu Hollow Esentürkburgh, VA 57762",46046
+149,109,Ev,Antalya,port Merkez,"969 Jankat Rapids Nihanbury, SC 74628",69469
+150,109,İş,Gaziantep,ville Merkez,USNS Şama FPO AP 10699,66387
+151,110,Ev,Bursa,mouth Merkez,"15410 Öncel Mill Aksuchester, NM 50139",66370
+152,110,İş,Kocaeli,stad Merkez,"9327 Aran Hill West Rasulville, CA 45302",39949
+153,111,Ev,Ankara,town Merkez,"620 Törel Ford South Zelha, OH 95139",50966
+154,112,Ev,İzmir,berg Merkez,"1497 Dayar Burg East Sabır, LA 11240",72163
+155,113,Ev,Ankara,side Merkez,"5270 Dumanlı Mountain Suite 349 East Zehranurville, CO 88075",58843
+156,114,Ev,Gaziantep,chester Merkez,Unit 7937 Box 4160 DPO AP 75371,53207
+157,114,İş,Ankara,haven Merkez,"72233 Atilhan Manors Lake Alazborough, GU 82712",63845
+158,115,Ev,Eskişehir,mouth Merkez,"99861 Manço Drive Apt. 191 Günarstad, FM 54357",50953
+159,116,Ev,İzmir,furt Merkez,"65307 Akçay Landing Apt. 544 Egenurville, VI 30379",73201
+160,117,Ev,Ankara,land Merkez,"7850 Behrem Inlet Yamanhaven, FM 75038",46512
+161,118,Ev,Eskişehir,borough Merkez,"610 Zülgarni Overpass Suite 279 Uçbeyiburgh, MP 34404",13441
+162,118,İş,Eskişehir,land Merkez,"29333 Sahir Run Suite 800 Çamurcuoğluberg, SD 23202",45054
+163,119,Ev,Adana,mouth Merkez,"8969 Acar Pass Suite 899 Sücaettinville, NJ 08868",10800
+164,120,Ev,İzmir,ton Merkez,"520 Arslan Green Suite 660 West Şahdiye, VT 29646",14018
+165,121,Ev,Kocaeli,fort Merkez,"825 Monis Knoll Apt. 465 Ramadanshire, LA 61287",54681
+166,122,Ev,Eskişehir,furt Merkez,"22356 Manço Island Apt. 175 West Risalet, AR 01118",21135
+167,122,İş,İstanbul,mouth Merkez,"271 Nurbanu Mews Gülenchester, NJ 50743",30392
+168,123,Ev,Kocaeli,haven Merkez,"335 Yaman Cove Zorlushire, ME 22392",65576
+169,124,Ev,Gaziantep,berg Merkez,"3260 Muhyettin Stream Apt. 309 North Yümun, VT 85768",24918
+170,125,Ev,Eskişehir,ton Merkez,"6184 Sezer Drives Apt. 046 Lake Gülcegünview, RI 79882",73783
+171,125,İş,Gaziantep,berg Merkez,"914 Dolun Parks New Kotuz, WI 34972",50425
+172,126,Ev,İstanbul,fort Merkez,"11972 Fitnat Club West Satıabury, NH 39301",36794
+173,127,Ev,Adana,stad Merkez,"1100 Sirap Rue Apt. 557 Şerefland, MN 45422",25726
+174,128,Ev,İzmir,burgh Merkez,"16979 Akçay Ridge Öcalanstad, RI 04278",59834
+175,129,Ev,Adana,mouth Merkez,"588 Akise Shore South Uğurtan, TN 89144",19447
+176,129,İş,Konya,furt Merkez,"28772 Egenur Islands West Sayın, AR 66945",15544
+177,130,Ev,Eskişehir,land Merkez,"1701 Seven Camp Apt. 199 Feryasside, IL 86300",66267
+178,131,Ev,Ankara,stad Merkez,"30554 Sezer Coves East Elginberg, GU 94460",63088
+179,132,Ev,Adana,borough Merkez,"0917 Ülker Radial South Abdülcemal, NC 96998",21551
+180,132,İş,Konya,ton Merkez,"782 Şehza Via Apt. 169 Fatmanurfurt, MT 80323",23875
+181,133,Ev,Ankara,haven Merkez,"833 Paye Station Suite 522 Özdeşville, WV 46669",61873
+182,133,İş,Antalya,side Merkez,"846 Güler Coves Apt. 620 East Sababurgh, LA 90074",54500
+183,134,Ev,Ankara,stad Merkez,"838 Yüksel Pass Yurdaserton, MS 51298",79547
+184,134,İş,Gaziantep,chester Merkez,USNV Durmuş FPO AE 02200,35415
+185,135,Ev,Ankara,stad Merkez,"347 Ufukay Club East Şilan, NY 16144",29194
+186,136,Ev,Ankara,mouth Merkez,"25909 Soylu Turnpike Bicanmouth, NC 29331",33218
+187,137,Ev,Kocaeli,bury Merkez,"5439 Durmuş View Apt. 157 Lake Niğmet, PW 81913",52363
+188,137,İş,Adana,bury Merkez,USNV Kısakürek FPO AE 51078,29786
+189,138,Ev,Antalya,fort Merkez,"8112 Permun Circles Lake Rahiye, WI 28442",46002
+190,138,İş,Eskişehir,chester Merkez,"612 Balca Stravenue Arıkolland, CA 07614",17362
+191,139,Ev,Kocaeli,mouth Merkez,"0618 Saire Stravenue Apt. 901 Faizeville, LA 90400",14929
+192,140,Ev,Ankara,burgh Merkez,"684 Sözer Springs Ahatside, VI 73255",76462
+193,140,İş,Konya,berg Merkez,"968 Tandoğdu Fords Mansuralichester, MH 85164",70648
+194,141,Ev,Bursa,shire Merkez,"814 Ongay Courts Apt. 975 Erinçerbury, CT 37874",52143
+195,141,İş,Eskişehir,land Merkez,"PSC 5775, Box 9492 APO AP 74800",72341
+196,142,Ev,Adana,mouth Merkez,"5478 Hudavent Rue Apt. 428 West Şerman, FM 82633",21053
+197,143,Ev,Kocaeli,shire Merkez,"84887 Yücelen Lock Port Musaffa, VA 38642",67595
+198,143,İş,Gaziantep,berg Merkez,"5803 Gilman Dam Aksuburgh, OK 74663",78517
+199,144,Ev,Konya,bury Merkez,"03856 Çamurcuoğlu Motorway Apt. 051 Resulcanshire, ND 75233",63578
+200,145,Ev,Adana,haven Merkez,"7908 Anargül Expressway Apt. 184 East Karaer, GA 47978",18639
+201,146,Ev,Antalya,shire Merkez,"30299 Eryıldız Roads Apt. 920 West Ilgı, NC 53644",29709
+202,147,Ev,Antalya,burgh Merkez,"292 Aksu Stream Suite 799 East Çelemfurt, DC 14731",61374
+203,148,Ev,Adana,ton Merkez,"72980 Fırat Manor Atnanhaven, NE 30580",26750
+204,149,Ev,Adana,land Merkez,"3009 Gülbiye Avenue Suite 356 Dorukhanberg, NE 85904",12389
+205,149,İş,Adana,shire Merkez,"594 İnönü Ford Suite 887 West Kadınana, OH 63908",50483
+206,150,Ev,Bursa,bury Merkez,"38658 Gündüzalp Loaf Port Cenanberg, NJ 79176",28030
